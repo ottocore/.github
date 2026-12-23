@@ -1,11 +1,17 @@
-# OttoCore
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./ottocore-lockup-reversed.svg">
+  <img src="./ottocore-lockup.svg" alt="ottocore" height="48">
+</picture>
 
-Engineering workflows, developer tooling, and configuration-as-code for reliable agent-assisted software delivery.
+ottocore™ is an agent playground: set agents loose on a task, watch them work side by side and step in.
 
-## Focus
+```text
+o┼┼ocore
+an agent playground
+```
 
-- **Structured workflows** — repeatable design, review, and verification loops built into the repository.
-- **Declarative operations** — infrastructure, repository policy, and publishing managed from versioned configuration.
-- **Minimal, auditable tooling** — standard libraries, strict checks, and explicit permission boundaries.
+[ottocore.dev](https://ottocore.dev) · [hello@ottocore.dev](mailto:hello@ottocore.dev)
 
-[ottocore.dev](https://ottocore.dev) · [vin@ottocore.dev](mailto:vin@ottocore.dev)
+---
+
+<sub>ottocore, otto, the Split O logo and o┼┼o are trademarks of Vin Navin Patel.</sub>
